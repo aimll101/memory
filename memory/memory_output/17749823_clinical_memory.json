@@ -1,0 +1,176 @@
+{
+  "subject_id": 17749823,
+  "gender": "F",
+  "anchor_age": 61,
+  "allergies": [
+    ""
+  ],
+  "cancer_history": [],
+  "chronic_diseases": [],
+  "baseline_labs": {
+    "white_blood_cells": 9.5,
+    "reticulocyte_count,_absolute": 0.09,
+    "platelet_count": 206,
+    "mcv": 93,
+    "mch": 29.2,
+    "l": 5,
+    "sodium": 141,
+    "potassium": 4.2,
+    "phosphate": 4.3,
+    "magnesium": 2,
+    "i": 1,
+    "h": 2,
+    "glucose": 94,
+    "chloride": 99,
+    "calcium,_total": 9.1,
+    "bicarbonate": 28,
+    "anion_gap": 14,
+    "bilirubin,_total": 0.4,
+    "absolute_basophil_count": 0.03,
+    "monocytes": 6.3,
+    "basophils": 0.2,
+    "eag": 117,
+    "%_hemoglobin_a1c": 5.7,
+    "urea_nitrogen": 20
+  },
+  "baseline_vitals": {
+    "heart_rate": 98,
+    "resp_rate": 182
+  },
+  "discharge_medications": [
+    {
+      "drug": "Dexamethasone",
+      "dose": "4",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Atovaquone Suspension",
+      "dose": "1500",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Acetaminophen IV",
+      "dose": "1000",
+      "route": "IV"
+    },
+    {
+      "drug": "Acetaminophen",
+      "dose": "650",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Polyethylene Glycol",
+      "dose": "17",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Senna",
+      "dose": "8.6",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Bisacodyl",
+      "dose": "10",
+      "route": "PO"
+    },
+    {
+      "drug": "Lactated Ringers",
+      "dose": "1000",
+      "route": "IV"
+    },
+    {
+      "drug": "Gabapentin",
+      "dose": "100",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Ondansetron",
+      "dose": "4",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Dexamethasone",
+      "dose": "4",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Maalox/Diphenhydramine/Lidocaine",
+      "dose": "15",
+      "route": "PO"
+    },
+    {
+      "drug": "Bengay Cream",
+      "dose": "1",
+      "route": "TP"
+    },
+    {
+      "drug": "Pantoprazole",
+      "dose": "40",
+      "route": "PO"
+    },
+    {
+      "drug": "Dexamethasone",
+      "dose": "4",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Letrozole",
+      "dose": "2.5",
+      "route": "PO"
+    },
+    {
+      "drug": "Acetaminophen",
+      "dose": "500-1000",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Multivitamins",
+      "dose": "1",
+      "route": "PO"
+    },
+    {
+      "drug": "amLODIPine",
+      "dose": "5",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Heparin Flush (10 units/ml)",
+      "dose": "5",
+      "route": "IV"
+    },
+    {
+      "drug": "Sodium Chloride 0.9%  Flush",
+      "dose": "10",
+      "route": "IV"
+    },
+    {
+      "drug": "Heparin",
+      "dose": "5000",
+      "route": "SC"
+    },
+    {
+      "drug": "Ondansetron",
+      "dose": "8",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Heparin Flush (100 units/ml)",
+      "dose": "5",
+      "route": "IV"
+    },
+    {
+      "drug": "Acetaminophen",
+      "dose": "650",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Sodium Chloride 0.9%",
+      "dose": "1000",
+      "route": "IV"
+    }
+  ],
+  "daily_summaries": {
+    "summary": "患者住院期间病情总体呈恶化趋势，表现为持续升高的肝酶（ALT、AST）、乳酸脱氢酶及白细胞计数波动升高，提示可能存在肝损伤和系统性炎症。最关键异常是显著升高的乳酸脱氢酶（LDH）和进行性加重的代谢紊乱（如高钾、氮质血症）。",
+    "trend": "worsen"
+  }
+}

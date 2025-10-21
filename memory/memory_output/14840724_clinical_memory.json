@@ -1,0 +1,139 @@
+{
+  "subject_id": 14840724,
+  "gender": "F",
+  "anchor_age": 42,
+  "allergies": [
+    ""
+  ],
+  "cancer_history": [
+    {
+      "icd9": "1963",
+      "desc": "Secondary and unspecified malignant neoplasm of lymph nodes of axilla and upper limb"
+    },
+    {
+      "icd9": "1749",
+      "desc": "Malignant neoplasm of breast (female), unspecified"
+    }
+  ],
+  "chronic_diseases": [
+    {
+      "icd9": "3051",
+      "desc": "Tobacco use disorder"
+    }
+  ],
+  "baseline_labs": {},
+  "baseline_vitals": {
+    "temp": 98.7,
+    "heart_rate": 56,
+    "sbp": 90,
+    "dbp": 60,
+    "resp_rate": 18,
+    "spo2": 99
+  },
+  "discharge_medications": [
+    {
+      "drug": "OxycoDONE (Immediate Release) ",
+      "dose": "10-20",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "TraMADOL (Ultram)",
+      "dose": "100",
+      "route": "PO"
+    },
+    {
+      "drug": "Lorazepam",
+      "dose": "0.5-1",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Acetaminophen",
+      "dose": "1000",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Diazepam",
+      "dose": "5",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Gabapentin",
+      "dose": "800",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "TraMADOL (Ultram)",
+      "dose": "50",
+      "route": "PO"
+    },
+    {
+      "drug": "Sodium Chloride 0.9%",
+      "dose": "1000",
+      "route": "IV"
+    },
+    {
+      "drug": "OxycoDONE (Immediate Release) ",
+      "dose": "5",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Acetaminophen",
+      "dose": "650",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Lorazepam",
+      "dose": "0.5-1",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Acetaminophen",
+      "dose": "650",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "OxycoDONE (Immediate Release) ",
+      "dose": "15",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Influenza Virus Vaccine",
+      "dose": "0.5",
+      "route": "IM"
+    },
+    {
+      "drug": "HYDROmorphone (Dilaudid)",
+      "dose": "20",
+      "route": "IVPCA"
+    },
+    {
+      "drug": "Ondansetron",
+      "dose": "4",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Lorazepam",
+      "dose": "0.5-1",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Sodium Chloride 0.9%  Flush",
+      "dose": "3",
+      "route": "IV"
+    },
+    {
+      "drug": "Duloxetine",
+      "dose": "60",
+      "route": "PO"
+    },
+    {
+      "drug": "Levothyroxine Sodium",
+      "dose": "50",
+      "route": "PO/NG"
+    }
+  ],
+  "daily_summaries": {
+    "summary": "结构化记录较少，依据出院生命体征：体温98.7，心率56，血压90/60，呼吸18，血氧99%。整体趋于稳定。",
+    "trend": "stable"
+  }
+}

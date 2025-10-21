@@ -1,0 +1,181 @@
+{
+  "subject_id": 18206867,
+  "gender": "F",
+  "anchor_age": 46,
+  "allergies": [
+    ""
+  ],
+  "cancer_history": [],
+  "chronic_diseases": [],
+  "baseline_labs": {
+    "white_blood_cells": 9.7,
+    "rdw": 12.8,
+    "platelet_count": 236,
+    "mchc": 32.9,
+    "mch": 26.4,
+    "rdw-sd": 37,
+    "inr(pt)": 1.1,
+    "l": 4,
+    "ptt": 28.6,
+    "pt": 12.3,
+    "mcv": 82,
+    "anion_gap": 12,
+    "bicarbonate": 24,
+    "chloride": 108,
+    "creatinine": 0.6,
+    "h": 1,
+    "i": 1,
+    "magnesium": 1.9,
+    "potassium": 3.9,
+    "sodium": 144,
+    "urea_nitrogen": 8,
+    "red_blood_cells": 3.97
+  },
+  "baseline_vitals": {
+    "heart_rate": 75,
+    "sbp": 120,
+    "dbp": 80,
+    "spo2": 98
+  },
+  "discharge_medications": [
+    {
+      "drug": "Senna",
+      "dose": "8.6",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Bisacodyl",
+      "dose": "10",
+      "route": "PO"
+    },
+    {
+      "drug": "HYDROmorphone (Dilaudid)",
+      "dose": "2-4",
+      "route": "PO"
+    },
+    {
+      "drug": "Lactated Ringers",
+      "dose": "1000",
+      "route": "IV"
+    },
+    {
+      "drug": "Sodium Chloride 0.9%  Flush",
+      "dose": "3-10",
+      "route": "IV"
+    },
+    {
+      "drug": "Haloperidol",
+      "dose": "0.5-1.5",
+      "route": "IV"
+    },
+    {
+      "drug": "Lactated Ringers",
+      "dose": "1000",
+      "route": "IV"
+    },
+    {
+      "drug": "Lactated Ringers",
+      "dose": "1000",
+      "route": "IV"
+    },
+    {
+      "drug": "MetFORMIN (Glucophage)",
+      "dose": "1000",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "CeFAZolin",
+      "dose": "2",
+      "route": "IV"
+    },
+    {
+      "drug": "HYDROmorphone (Dilaudid)",
+      "dose": "0.125",
+      "route": "IV"
+    },
+    {
+      "drug": "Heparin",
+      "dose": "5000",
+      "route": "SC"
+    },
+    {
+      "drug": "Glucagon",
+      "dose": "1",
+      "route": "IM"
+    },
+    {
+      "drug": "Lactated Ringers",
+      "dose": "1000",
+      "route": "IV"
+    },
+    {
+      "drug": "Docusate Sodium",
+      "dose": "100",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Dextrose 50%",
+      "dose": "12.5",
+      "route": "IV"
+    },
+    {
+      "drug": "Acetaminophen",
+      "dose": "650",
+      "route": "PO"
+    },
+    {
+      "drug": "Sodium Chloride 0.9%  Flush",
+      "dose": "3-10",
+      "route": "IV"
+    },
+    {
+      "drug": "Fluticasone-Salmeterol Diskus (250/50) ",
+      "dose": "1",
+      "route": "IH"
+    },
+    {
+      "drug": "Glucose Gel",
+      "dose": "15",
+      "route": "PO"
+    },
+    {
+      "drug": "OxyCODONE (Immediate Release)",
+      "dose": "5-10",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Ketorolac",
+      "dose": "15",
+      "route": "IV"
+    },
+    {
+      "drug": "Iso-Osmotic Dextrose",
+      "dose": "50",
+      "route": "IV"
+    },
+    {
+      "drug": "Albuterol Inhaler",
+      "dose": "2",
+      "route": "IH"
+    },
+    {
+      "drug": "Ondansetron",
+      "dose": "4",
+      "route": "IV"
+    },
+    {
+      "drug": "Montelukast",
+      "dose": "10",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Cetirizine",
+      "dose": "10",
+      "route": "PO"
+    }
+  ],
+  "daily_summaries": {
+    "summary": "患者住院期间血红蛋白、红细胞计数及 hematocrit 持续下降，提示进行性贫血加重，病情呈恶化趋势。最关键异常为进行性加重的低血红蛋白（从10.05 g/dL降至8.4 g/dL）及伴随的小细胞低色素性贫血指标（MCV、MCH降低）。",
+    "trend": "worsen"
+  }
+}

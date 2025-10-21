@@ -1,0 +1,121 @@
+{
+  "subject_id": 11489167,
+  "gender": "F",
+  "anchor_age": 55,
+  "allergies": [
+    ""
+  ],
+  "cancer_history": [
+    {
+      "icd9": "1963",
+      "desc": "Secondary and unspecified malignant neoplasm of lymph nodes of axilla and upper limb"
+    },
+    {
+      "icd9": "1749",
+      "desc": "Malignant neoplasm of breast (female), unspecified"
+    }
+  ],
+  "chronic_diseases": [
+    {
+      "icd9": "4019",
+      "desc": "Unspecified essential hypertension"
+    },
+    {
+      "icd9": "4148",
+      "desc": "Other specified forms of chronic ischemic heart disease"
+    },
+    {
+      "icd9": "2724",
+      "desc": "Other and unspecified hyperlipidemia"
+    },
+    {
+      "icd9": "25000",
+      "desc": "Diabetes mellitus without mention of complication, type II or unspecified type, not stated as uncontrolled"
+    },
+    {
+      "icd9": "412",
+      "desc": "Old myocardial infarction"
+    }
+  ],
+  "baseline_labs": {
+    "creatinine": 0.6,
+    "magnesium": 1.8,
+    "phosphate": 3.7,
+    "potassium": 4.1,
+    "sodium": 142,
+    "urea_nitrogen": 13,
+    "anion_gap": 12,
+    "platelet_count": 233,
+    "white_blood_cells": 9.1,
+    "bicarbonate": 27,
+    "calcium,_total": 8.7,
+    "chloride": 107
+  },
+  "baseline_vitals": {
+    "heart_rate": 75,
+    "sbp": 120,
+    "dbp": 80,
+    "spo2": 98
+  },
+  "discharge_medications": [
+    {
+      "drug": "Metoprolol Tartrate",
+      "dose": "25",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Multivitamins",
+      "dose": "1",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Heparin",
+      "dose": "5000",
+      "route": "SC"
+    },
+    {
+      "drug": "Lactated Ringers",
+      "dose": "1000",
+      "route": "IV"
+    },
+    {
+      "drug": "HYDROmorphone (Dilaudid)",
+      "dose": "0.25",
+      "route": "IV"
+    },
+    {
+      "drug": "Sodium Chloride 0.9%  Flush",
+      "dose": "3",
+      "route": "IV"
+    },
+    {
+      "drug": "Atorvastatin",
+      "dose": "80",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Acetaminophen",
+      "dose": "1000",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "OxycoDONE (Immediate Release) ",
+      "dose": "5-10",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Ondansetron",
+      "dose": "8",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Prochlorperazine",
+      "dose": "10",
+      "route": "PO"
+    }
+  ],
+  "daily_summaries": {
+    "summary": "患者住院期间实验室指标总体趋于稳定，部分贫血相关参数提示慢性病性贫血或营养相关性贫血持续存在。最关键异常为显著升高的MCV（107.0 fL）和RDW（17.7%），提示大细胞性贫血，需警惕维生素B12或叶酸缺乏及骨髓相关病变。",
+    "trend": "stable"
+  }
+}

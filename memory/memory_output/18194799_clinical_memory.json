@@ -1,0 +1,68 @@
+{
+  "subject_id": 18194799,
+  "gender": "F",
+  "anchor_age": 40,
+  "allergies": [
+    ""
+  ],
+  "cancer_history": [
+    {
+      "icd9": "1748",
+      "desc": "Malignant neoplasm of other specified sites of female breast"
+    }
+  ],
+  "chronic_diseases": [],
+  "baseline_labs": {},
+  "baseline_vitals": {
+    "heart_rate": 75,
+    "sbp": 120,
+    "dbp": 80,
+    "spo2": 98
+  },
+  "discharge_medications": [
+    {
+      "drug": "Ondansetron",
+      "dose": "4",
+      "route": "IV"
+    },
+    {
+      "drug": "Docusate Sodium",
+      "dose": "100",
+      "route": "PO"
+    },
+    {
+      "drug": "OxycoDONE (Immediate Release) ",
+      "dose": "5-10",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Influenza Virus Vaccine",
+      "dose": "0.5",
+      "route": "IM"
+    },
+    {
+      "drug": "Morphine Sulfate",
+      "dose": "2-4",
+      "route": "IV"
+    },
+    {
+      "drug": "Lactated Ringers",
+      "dose": "1000",
+      "route": "IV"
+    },
+    {
+      "drug": "Acetaminophen",
+      "dose": "325-650",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Sodium Chloride 0.9%  Flush",
+      "dose": "3",
+      "route": "IV"
+    }
+  ],
+  "daily_summaries": {
+    "summary": "结构化记录较少，依据出院生命体征：心率75，血压120/80，血氧98%。整体趋于稳定。",
+    "trend": "stable"
+  }
+}

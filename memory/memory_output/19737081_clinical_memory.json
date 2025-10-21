@@ -1,0 +1,368 @@
+{
+  "subject_id": 19737081,
+  "gender": "F",
+  "anchor_age": 50,
+  "allergies": [
+    ""
+  ],
+  "cancer_history": [
+    {
+      "icd9": "1748",
+      "desc": "Malignant neoplasm of other specified sites of female breast"
+    },
+    {
+      "icd9": "1985",
+      "desc": "Secondary malignant neoplasm of bone and bone marrow"
+    },
+    {
+      "icd9": "1977",
+      "desc": "Malignant neoplasm of liver, secondary"
+    }
+  ],
+  "chronic_diseases": [
+    {
+      "icd9": "2874",
+      "desc": "Secondary thrombocytopenia"
+    },
+    {
+      "icd9": "27542",
+      "desc": "Hypercalcemia"
+    }
+  ],
+  "baseline_labs": {
+    "mcv": 86,
+    "anion_gap": 14,
+    "calcium,_total": 10,
+    "creatinine": 1,
+    "glucose": 101,
+    "magnesium": 1.8,
+    "potassium": 3.9,
+    "sodium": 137,
+    "urea_nitrogen": 13,
+    "mch": 29.7,
+    "white_blood_cells": 6.3,
+    "bicarbonate": 23,
+    "phosphate": 4,
+    "mchc": 34.5,
+    "chloride": 104,
+    "amylase": 25,
+    "lipase": 22,
+    "inr(pt)": 1.1,
+    "pt": 13.2,
+    "ptt": 25.3,
+    "bands": 0,
+    "basophils": 0,
+    "eosinophils": 0,
+    "lymphocytes": 29,
+    "monocytes": 11,
+    "neutrophils": 69,
+    "atypical_lymphocytes": 0,
+    "ph": 6.5,
+    "specific_gravity": 1.008,
+    "green_top_hold_(plasma)": 4.0,
+    "bilirubin,_indirect": 1.3,
+    "potassium,_whole_blood": 4,
+    "sodium,_whole_blood": 136,
+    "calculated_bicarbonate,_whole_blood": 24,
+    "chloride,_whole_blood": 105,
+    "hematocrit,_calculated": 25,
+    "lactate": 1.5
+  },
+  "baseline_vitals": {
+    "heart_rate": 75,
+    "sbp": 120,
+    "dbp": 80,
+    "spo2": 98
+  },
+  "discharge_medications": [
+    {
+      "drug": "Potassium Phosphate",
+      "dose": "15",
+      "route": "IV"
+    },
+    {
+      "drug": "Neutra-Phos",
+      "dose": "2",
+      "route": "PO"
+    },
+    {
+      "drug": "NS",
+      "dose": "500",
+      "route": "IV"
+    },
+    {
+      "drug": "Potassium Chl 40 mEq / 1000 mL NS",
+      "dose": "1000",
+      "route": "IV"
+    },
+    {
+      "drug": "Potassium Chloride",
+      "dose": "40",
+      "route": "IV"
+    },
+    {
+      "drug": "NS",
+      "dose": "500",
+      "route": "IV"
+    },
+    {
+      "drug": "Potassium Chloride",
+      "dose": "40",
+      "route": "PO"
+    },
+    {
+      "drug": "Zolpidem Tartrate",
+      "dose": "10",
+      "route": "PO"
+    },
+    {
+      "drug": "Potassium Chloride",
+      "dose": "60",
+      "route": "IV"
+    },
+    {
+      "drug": "Potassium Chloride",
+      "dose": "40",
+      "route": "IV"
+    },
+    {
+      "drug": "NS",
+      "dose": "1000",
+      "route": "IV"
+    },
+    {
+      "drug": "NS",
+      "dose": "500",
+      "route": "IV"
+    },
+    {
+      "drug": "Magnesium Sulfate",
+      "dose": "4",
+      "route": "IV"
+    },
+    {
+      "drug": "Magnesium Sulfate",
+      "dose": "2",
+      "route": "IV"
+    },
+    {
+      "drug": "SW",
+      "dose": "100",
+      "route": "IV"
+    },
+    {
+      "drug": "SW",
+      "dose": "50-100",
+      "route": "IV"
+    },
+    {
+      "drug": "Magnesium Sulfate",
+      "dose": "2-4",
+      "route": "IV"
+    },
+    {
+      "drug": "SW",
+      "dose": "50",
+      "route": "IV"
+    },
+    {
+      "drug": "NS",
+      "dose": "1000",
+      "route": "IV"
+    },
+    {
+      "drug": "Furosemide",
+      "dose": "20",
+      "route": "IV"
+    },
+    {
+      "drug": "SW",
+      "dose": "50",
+      "route": "IV"
+    },
+    {
+      "drug": "Magnesium Sulfate",
+      "dose": "2",
+      "route": "IV"
+    },
+    {
+      "drug": "Calcitonin Salmon",
+      "dose": "250",
+      "route": "SC"
+    },
+    {
+      "drug": "NS",
+      "dose": "1000",
+      "route": "IV"
+    },
+    {
+      "drug": "Acetaminophen",
+      "dose": "650",
+      "route": "PO"
+    },
+    {
+      "drug": "DiphenhydrAMINE",
+      "dose": "25-50",
+      "route": "IV"
+    },
+    {
+      "drug": "DiphenhydrAMINE",
+      "dose": "25-50",
+      "route": "PO"
+    },
+    {
+      "drug": "Dexamethasone",
+      "dose": "10",
+      "route": "IV"
+    },
+    {
+      "drug": "DiphenhydrAMINE",
+      "dose": "25",
+      "route": "IV"
+    },
+    {
+      "drug": "DiphenhydrAMINE",
+      "dose": "25",
+      "route": "PO"
+    },
+    {
+      "drug": "NS",
+      "dose": "250",
+      "route": "IV"
+    },
+    {
+      "drug": "NS",
+      "dose": "250",
+      "route": "IV"
+    },
+    {
+      "drug": "Pamidronate",
+      "dose": "90",
+      "route": "IV"
+    },
+    {
+      "drug": "Trastuzumab",
+      "dose": "128",
+      "route": "IV"
+    },
+    {
+      "drug": "NS",
+      "dose": "1000",
+      "route": "IV"
+    },
+    {
+      "drug": "Acetaminophen",
+      "dose": "1000",
+      "route": "PO"
+    },
+    {
+      "drug": "Meperidine",
+      "dose": "12.5",
+      "route": "IV"
+    },
+    {
+      "drug": "NS",
+      "dose": "1000",
+      "route": "IV"
+    },
+    {
+      "drug": "DiphenhydrAMINE",
+      "dose": "25-50",
+      "route": "IV"
+    },
+    {
+      "drug": "DiphenhydrAMINE",
+      "dose": "25-50",
+      "route": "PO"
+    },
+    {
+      "drug": "Acetaminophen",
+      "dose": "650",
+      "route": "PO"
+    },
+    {
+      "drug": "NS",
+      "dose": "250",
+      "route": "IV"
+    },
+    {
+      "drug": "Trastuzumab",
+      "dose": "255",
+      "route": "IV"
+    },
+    {
+      "drug": "NS",
+      "dose": "1000",
+      "route": "IV"
+    },
+    {
+      "drug": "NS",
+      "dose": "1000",
+      "route": "IV"
+    },
+    {
+      "drug": "Docusate Sodium",
+      "dose": "100",
+      "route": "PO"
+    },
+    {
+      "drug": "Prochlorperazine",
+      "dose": "10",
+      "route": "PO"
+    },
+    {
+      "drug": "Lorazepam",
+      "dose": "0.5",
+      "route": "IV"
+    },
+    {
+      "drug": "Prochlorperazine",
+      "dose": "10",
+      "route": "IV"
+    },
+    {
+      "drug": "Lorazepam",
+      "dose": "0.5",
+      "route": "PO"
+    },
+    {
+      "drug": "Ondansetron",
+      "dose": "4",
+      "route": "IV"
+    },
+    {
+      "drug": "Pantoprazole",
+      "dose": "40",
+      "route": "PO"
+    },
+    {
+      "drug": "Sodium Chloride 0.9%  Flush",
+      "dose": "3",
+      "route": "IV"
+    },
+    {
+      "drug": "Acetaminophen",
+      "dose": "325-650",
+      "route": "PO"
+    },
+    {
+      "drug": "NS",
+      "dose": "1000",
+      "route": "IV"
+    },
+    {
+      "drug": "Senna",
+      "dose": "1",
+      "route": "PO"
+    },
+    {
+      "drug": "1/2 NS",
+      "dose": "1000",
+      "route": "IV"
+    }
+  ],
+  "daily_summaries": {
+    "summary": "患者住院期间病情总体呈改善趋势，血小板计数、贫血指标及钙水平逐步恢复正常，多器官功能指标趋于稳定。最关键异常为持续性血小板减少合并显著高钙血症，后者在治疗后明显下降。",
+    "trend": "improve"
+  }
+}

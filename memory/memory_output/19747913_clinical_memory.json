@@ -1,0 +1,112 @@
+{
+  "subject_id": 19747913,
+  "gender": "F",
+  "anchor_age": 82,
+  "allergies": [
+    ""
+  ],
+  "cancer_history": [
+    {
+      "icd9": "1748",
+      "desc": "Malignant neoplasm of other specified sites of female breast"
+    }
+  ],
+  "chronic_diseases": [
+    {
+      "icd9": "4019",
+      "desc": "Unspecified essential hypertension"
+    },
+    {
+      "icd9": "43310",
+      "desc": "Occlusion and stenosis of carotid artery without mention of cerebral infarction"
+    },
+    {
+      "icd9": "43330",
+      "desc": "Occlusion and stenosis of multiple and bilateral precerebral arteries without mention of cerebral infarction"
+    },
+    {
+      "icd9": "53081",
+      "desc": "Esophageal reflux"
+    },
+    {
+      "icd9": "47831",
+      "desc": "Unilateral paralysis of vocal cords or larynx, partial"
+    }
+  ],
+  "baseline_labs": {},
+  "baseline_vitals": {
+    "temp": 97.8,
+    "heart_rate": 93
+  },
+  "discharge_medications": [
+    {
+      "drug": "Heparin",
+      "dose": "5000",
+      "route": "SC"
+    },
+    {
+      "drug": "traZODONE",
+      "dose": "25",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Albuterol Inhaler",
+      "dose": "2",
+      "route": "IH"
+    },
+    {
+      "drug": "Influenza Virus Vaccine",
+      "dose": "0.5",
+      "route": "IM"
+    },
+    {
+      "drug": "Sodium Chloride 0.9%  Flush",
+      "dose": "3",
+      "route": "IV"
+    },
+    {
+      "drug": "TraMADOL (Ultram)",
+      "dose": "25",
+      "route": "PO"
+    },
+    {
+      "drug": "OLANZapine",
+      "dose": "2.5",
+      "route": "PO"
+    },
+    {
+      "drug": "Acetaminophen",
+      "dose": "650",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Latanoprost 0.005% Ophth. Soln.",
+      "dose": "1",
+      "route": "BOTH EYES"
+    },
+    {
+      "drug": "Lithium Carbonate SR (Lithobid)",
+      "dose": "600",
+      "route": "PO"
+    },
+    {
+      "drug": "Amlodipine",
+      "dose": "5",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Aspirin",
+      "dose": "81",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Fluoxetine",
+      "dose": "20",
+      "route": "PO/NG"
+    }
+  ],
+  "daily_summaries": {
+    "summary": "结构化记录较少，依据出院生命体征：体温97.8，心率93。整体趋于稳定。",
+    "trend": "stable"
+  }
+}

@@ -1,0 +1,500 @@
+{
+  "subject_id": 19913456,
+  "gender": "F",
+  "anchor_age": 54,
+  "allergies": [
+    ""
+  ],
+  "cancer_history": [],
+  "chronic_diseases": [],
+  "baseline_labs": {
+    "platelet_count": 255,
+    "l": 6,
+    "vancomycin": 11.3,
+    "i": 1,
+    "h": 7,
+    "absolute_monocyte_count": 0.34,
+    "rdw": 14.5,
+    "myelocytes": 0,
+    "metamyelocytes": 0,
+    "mcv": 89,
+    "mch": 28.2,
+    "basophils": 0.4,
+    "bands": 0,
+    "atypical_lymphocytes": 0,
+    "mchc": 32.9,
+    "anion_gap": 16,
+    "eosinophils": 6.8,
+    "absolute_lymphocyte_count": 1.43,
+    "monocytes": 11.9,
+    "absolute_basophil_count": 0.05,
+    "neutrophils": 67.1,
+    "urea_nitrogen": 20,
+    "sodium": 136,
+    "potassium": 4.7,
+    "phosphate": 4.5,
+    "magnesium": 1.8,
+    "creatinine": 1.1,
+    "chloride": 96,
+    "bicarbonate": 25,
+    "specific_gravity": 1.009,
+    "rbc": 1,
+    "ph": 6,
+    "epithelial_cells": 0,
+    "wbc": 2,
+    "glucose": 99,
+    "calcium,_total": 8.6,
+    "white_blood_cells": 9.7,
+    "rdw-sd": 46,
+    "pt": 11.9,
+    "inr(pt)": 1.1,
+    "ptt": 25.1
+  },
+  "baseline_vitals": {
+    "heart_rate": 75,
+    "sbp": 120,
+    "dbp": 80,
+    "spo2": 98
+  },
+  "discharge_medications": [
+    {
+      "drug": "Famotidine",
+      "dose": "20",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Levofloxacin",
+      "dose": "750",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Vancomycin",
+      "dose": "1000",
+      "route": "IV"
+    },
+    {
+      "drug": "Torsemide",
+      "dose": "5",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Clindamycin",
+      "dose": "300",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Iso-Osmotic Dextrose",
+      "dose": "200",
+      "route": "IV"
+    },
+    {
+      "drug": "Ibuprofen",
+      "dose": "600",
+      "route": "PO"
+    },
+    {
+      "drug": "Ascorbic Acid",
+      "dose": "500",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Vancomycin",
+      "dose": "1000",
+      "route": "IV"
+    },
+    {
+      "drug": "Iso-Osmotic Dextrose",
+      "dose": "200",
+      "route": "IV"
+    },
+    {
+      "drug": "Acetaminophen",
+      "dose": "650",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Acetaminophen",
+      "dose": "650",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Sodium Chloride 0.9%  Flush",
+      "dose": "10",
+      "route": "IV"
+    },
+    {
+      "drug": "Heparin Flush (10 units/ml)",
+      "dose": "5",
+      "route": "IV"
+    },
+    {
+      "drug": "Torsemide",
+      "dose": "5",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Enoxaparin Sodium",
+      "dose": "40",
+      "route": "SC"
+    },
+    {
+      "drug": "Enoxaparin Sodium",
+      "dose": "40",
+      "route": "SC"
+    },
+    {
+      "drug": "Carvedilol",
+      "dose": "6.25",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Enoxaparin Sodium",
+      "dose": "40",
+      "route": "SC"
+    },
+    {
+      "drug": "Iso-Osmotic Dextrose",
+      "dose": "100",
+      "route": "IV"
+    },
+    {
+      "drug": "Piperacillin-Tazobactam",
+      "dose": "4.5",
+      "route": "IV"
+    },
+    {
+      "drug": "Acetaminophen IV",
+      "dose": "1000",
+      "route": "IV"
+    },
+    {
+      "drug": "Vancomycin",
+      "dose": "1000",
+      "route": "IV"
+    },
+    {
+      "drug": "Iso-Osmotic Dextrose",
+      "dose": "200",
+      "route": "IV"
+    },
+    {
+      "drug": "Heparin Flush (100 units/ml)",
+      "dose": "5",
+      "route": "IV"
+    },
+    {
+      "drug": "Calcium Gluconate",
+      "dose": "2",
+      "route": "IV"
+    },
+    {
+      "drug": "0.9% Sodium Chloride",
+      "dose": "1",
+      "route": "IV"
+    },
+    {
+      "drug": "Enoxaparin Sodium",
+      "dose": "40",
+      "route": "SC"
+    },
+    {
+      "drug": "Mirtazapine",
+      "dose": "30",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Acetaminophen IV",
+      "dose": "1000",
+      "route": "IV"
+    },
+    {
+      "drug": "Calcium Gluconate",
+      "dose": "2",
+      "route": "IV"
+    },
+    {
+      "drug": "0.9% Sodium Chloride",
+      "dose": "1",
+      "route": "IV"
+    },
+    {
+      "drug": "Magnesium Sulfate",
+      "dose": "2",
+      "route": "IV"
+    },
+    {
+      "drug": "Neutra-Phos",
+      "dose": "2",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Bag",
+      "dose": "1",
+      "route": "IV"
+    },
+    {
+      "drug": "Ciprofloxacin HCl",
+      "dose": "500",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "CeFAZolin",
+      "dose": "2",
+      "route": "IV"
+    },
+    {
+      "drug": "Iso-Osmotic Dextrose",
+      "dose": "50",
+      "route": "IV"
+    },
+    {
+      "drug": "0.9% Sodium Chloride",
+      "dose": "1",
+      "route": "IV"
+    },
+    {
+      "drug": "Neutra-Phos",
+      "dose": "2",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Calcium Gluconate",
+      "dose": "2",
+      "route": "IV"
+    },
+    {
+      "drug": "OxyCODONE (Immediate Release)",
+      "dose": "5-10",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "OxyCODONE (Immediate Release)",
+      "dose": "5-10",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Bag",
+      "dose": "1",
+      "route": "IV"
+    },
+    {
+      "drug": "Calcium Gluconate",
+      "dose": "2",
+      "route": "IV"
+    },
+    {
+      "drug": "0.9% Sodium Chloride",
+      "dose": "1",
+      "route": "IV"
+    },
+    {
+      "drug": "Magnesium Sulfate",
+      "dose": "2",
+      "route": "IV"
+    },
+    {
+      "drug": "Neutra-Phos",
+      "dose": "2",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Sodium Chloride 0.9%  Flush",
+      "dose": "10",
+      "route": "IV"
+    },
+    {
+      "drug": "Sodium Chloride 0.9%  Flush",
+      "dose": "10",
+      "route": "IV"
+    },
+    {
+      "drug": "Heparin Flush (100 units/ml)",
+      "dose": "2",
+      "route": "IV"
+    },
+    {
+      "drug": "Heparin Flush (10 units/ml)",
+      "dose": "5",
+      "route": "IV"
+    },
+    {
+      "drug": "Albumin 5% (25g / 500mL)",
+      "dose": "25",
+      "route": "IV"
+    },
+    {
+      "drug": "Lactated Ringers",
+      "dose": "1000",
+      "route": "IV"
+    },
+    {
+      "drug": "Acetaminophen IV",
+      "dose": "1000",
+      "route": "IV"
+    },
+    {
+      "drug": "Sodium Chloride 0.9%",
+      "dose": "1000",
+      "route": "IV"
+    },
+    {
+      "drug": "Meperidine",
+      "dose": "12.5",
+      "route": "IV"
+    },
+    {
+      "drug": "Phenazopyridine",
+      "dose": "100",
+      "route": "PO"
+    },
+    {
+      "drug": "Sodium Chloride 0.9%",
+      "dose": "1000",
+      "route": "IV"
+    },
+    {
+      "drug": "Heparin Flush (100 units/ml)",
+      "dose": "5",
+      "route": "IV"
+    },
+    {
+      "drug": "Sodium Chloride 0.9%  Flush",
+      "dose": "3",
+      "route": "IV"
+    },
+    {
+      "drug": "Heparin Flush (10 units/ml)",
+      "dose": "5",
+      "route": "IV"
+    },
+    {
+      "drug": "Lactated Ringers",
+      "dose": "1000",
+      "route": "IV"
+    },
+    {
+      "drug": "Hydrochlorothiazide",
+      "dose": "12.5",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Heparin Flush (100 units/ml)",
+      "dose": "3",
+      "route": "IV"
+    },
+    {
+      "drug": "OxyCODONE (Immediate Release)",
+      "dose": "5",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "BuPROPion (Sustained Release)",
+      "dose": "300",
+      "route": "PO"
+    },
+    {
+      "drug": "Lactated Ringers",
+      "dose": "1000",
+      "route": "IV"
+    },
+    {
+      "drug": "Heparin Flush (10 units/ml)",
+      "dose": "5",
+      "route": "IV"
+    },
+    {
+      "drug": "Sodium Chloride 0.9%  Flush",
+      "dose": "3",
+      "route": "IV"
+    },
+    {
+      "drug": "Lactated Ringers",
+      "dose": "1000",
+      "route": "IV"
+    },
+    {
+      "drug": "Heparin",
+      "dose": "5000",
+      "route": "SC"
+    },
+    {
+      "drug": "Gabapentin",
+      "dose": "100",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Cetirizine",
+      "dose": "10",
+      "route": "PO"
+    },
+    {
+      "drug": "Fluticasone-Salmeterol Diskus (100/50)",
+      "dose": "1",
+      "route": "IH"
+    },
+    {
+      "drug": "Docusate Sodium",
+      "dose": "100",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "LORazepam",
+      "dose": "0.5",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Iso-Osmotic Dextrose",
+      "dose": "50",
+      "route": "IV"
+    },
+    {
+      "drug": "CeFAZolin",
+      "dose": "2",
+      "route": "IV"
+    },
+    {
+      "drug": "Ondansetron",
+      "dose": "4",
+      "route": "IV"
+    },
+    {
+      "drug": "Influenza Vaccine Quadrivalent",
+      "dose": "0.5",
+      "route": "IM"
+    },
+    {
+      "drug": "Acetaminophen",
+      "dose": "650",
+      "route": "PO"
+    },
+    {
+      "drug": "Senna",
+      "dose": "8.6",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Albuterol 0.083% Neb Soln",
+      "dose": "1",
+      "route": "IH"
+    },
+    {
+      "drug": "Lactated Ringers",
+      "dose": "1000",
+      "route": "IV"
+    },
+    {
+      "drug": "Morphine Sulfate",
+      "dose": "100",
+      "route": "IVPCA"
+    },
+    {
+      "drug": "Sodium Chloride 0.9%  Flush",
+      "dose": "3",
+      "route": "IV"
+    }
+  ],
+  "daily_summaries": {
+    "summary": "患者住院期间病情总体呈恶化趋势，表现为进行性贫血（血红蛋白持续下降）和炎症指标升高（白细胞及中性粒细胞计数上升）。最关键异常为显著且进行性加重的贫血，可能提示出血、溶血或骨髓抑制等潜在问题。",
+    "trend": "worsen"
+  }
+}

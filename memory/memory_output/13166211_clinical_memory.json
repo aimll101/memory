@@ -1,0 +1,126 @@
+{
+  "subject_id": 13166211,
+  "gender": "F",
+  "anchor_age": 39,
+  "allergies": [
+    ""
+  ],
+  "cancer_history": [
+    {
+      "icd9": "1742",
+      "desc": "Malignant neoplasm of upper-inner quadrant of female breast"
+    },
+    {
+      "icd9": "1963",
+      "desc": "Secondary and unspecified malignant neoplasm of lymph nodes of axilla and upper limb"
+    }
+  ],
+  "chronic_diseases": [
+    {
+      "icd9": "53081",
+      "desc": "Esophageal reflux"
+    },
+    {
+      "icd9": "34690",
+      "desc": "Migraine, unspecified, without mention of intractable migraine without mention of status migrainosus"
+    }
+  ],
+  "baseline_labs": {},
+  "baseline_vitals": {
+    "heart_rate": 75,
+    "sbp": 120,
+    "dbp": 80,
+    "spo2": 98
+  },
+  "discharge_medications": [
+    {
+      "drug": "Heparin Flush (10 units/ml)",
+      "dose": "5",
+      "route": "IV"
+    },
+    {
+      "drug": "Sodium Chloride 0.9%  Flush",
+      "dose": "10",
+      "route": "IV"
+    },
+    {
+      "drug": "Cephalexin",
+      "dose": "500",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Heparin Flush (100 units/ml)",
+      "dose": "5",
+      "route": "IV"
+    },
+    {
+      "drug": "Omeprazole",
+      "dose": "20",
+      "route": "PO"
+    },
+    {
+      "drug": "Escitalopram Oxalate",
+      "dose": "10",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Iso-Osmotic Dextrose",
+      "dose": "50",
+      "route": "IV"
+    },
+    {
+      "drug": "Acetaminophen",
+      "dose": "650",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Ondansetron",
+      "dose": "4",
+      "route": "IV"
+    },
+    {
+      "drug": "CefazoLIN",
+      "dose": "1",
+      "route": "IV"
+    },
+    {
+      "drug": "Sodium Chloride 0.9%  Flush",
+      "dose": "3",
+      "route": "IV"
+    },
+    {
+      "drug": "OxycoDONE (Immediate Release) ",
+      "dose": "5-10",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "D5LR",
+      "dose": "1000",
+      "route": "IV"
+    },
+    {
+      "drug": "Lorazepam",
+      "dose": "0.5",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "HYDROmorphone (Dilaudid)",
+      "dose": "0.25",
+      "route": "IV"
+    },
+    {
+      "drug": "Senna",
+      "dose": "8.6",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Docusate Sodium",
+      "dose": "100",
+      "route": "PO/NG"
+    }
+  ],
+  "daily_summaries": {
+    "summary": "结构化记录较少，依据出院生命体征：心率75，血压120/80，血氧98%。整体趋于稳定。",
+    "trend": "stable"
+  }
+}

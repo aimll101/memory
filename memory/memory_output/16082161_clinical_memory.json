@@ -1,0 +1,154 @@
+{
+  "subject_id": 16082161,
+  "gender": "F",
+  "anchor_age": 38,
+  "allergies": [
+    ""
+  ],
+  "cancer_history": [
+    {
+      "icd9": "1748",
+      "desc": "Malignant neoplasm of other specified sites of female breast"
+    }
+  ],
+  "chronic_diseases": [],
+  "baseline_labs": {
+    "rdw": 14.2,
+    "platelet_count": 204,
+    "mcv": 98,
+    "white_blood_cells": 5,
+    "mchc": 33.1
+  },
+  "baseline_vitals": {
+    "heart_rate": 75,
+    "sbp": 120,
+    "dbp": 80,
+    "spo2": 98
+  },
+  "discharge_medications": [
+    {
+      "drug": "Cephalexin",
+      "dose": "500",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Senna",
+      "dose": "1",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Polyethylene Glycol",
+      "dose": "17",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Bisacodyl",
+      "dose": "10",
+      "route": "PO"
+    },
+    {
+      "drug": "Bisacodyl",
+      "dose": "10",
+      "route": "PR"
+    },
+    {
+      "drug": "Lorazepam",
+      "dose": "0.5",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "HYDROmorphone (Dilaudid)",
+      "dose": "4-6",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "Docusate Sodium",
+      "dose": "100",
+      "route": "PO"
+    },
+    {
+      "drug": "Heparin",
+      "dose": "5000",
+      "route": "SC"
+    },
+    {
+      "drug": "Cepacol (Menthol)",
+      "dose": "1",
+      "route": "PO"
+    },
+    {
+      "drug": "HYDROmorphone (Dilaudid)",
+      "dose": "2-4",
+      "route": "PO/NG"
+    },
+    {
+      "drug": "0.9% Sodium Chloride",
+      "dose": "100",
+      "route": "IVPCA"
+    },
+    {
+      "drug": "HYDROmorphone",
+      "dose": "20",
+      "route": "IVPCA"
+    },
+    {
+      "drug": "Ondansetron",
+      "dose": "4",
+      "route": "IV"
+    },
+    {
+      "drug": "HYDROmorphone",
+      "dose": "20",
+      "route": "IVPCA"
+    },
+    {
+      "drug": "0.9% Sodium Chloride",
+      "dose": "100",
+      "route": "IVPCA"
+    },
+    {
+      "drug": "CefazoLIN",
+      "dose": "2",
+      "route": "IV"
+    },
+    {
+      "drug": "0.9% Sodium Chloride",
+      "dose": "100",
+      "route": "IV"
+    },
+    {
+      "drug": "Lorazepam",
+      "dose": "0.5",
+      "route": "IV"
+    },
+    {
+      "drug": "Influenza Virus Vaccine",
+      "dose": "0.5",
+      "route": "IM"
+    },
+    {
+      "drug": "Acetaminophen",
+      "dose": "650",
+      "route": "PO"
+    },
+    {
+      "drug": "Potassium Chl 20 mEq / 1000 mL D5LR",
+      "dose": "1000",
+      "route": "IV"
+    },
+    {
+      "drug": "Aspirin",
+      "dose": "121.5",
+      "route": "PO"
+    },
+    {
+      "drug": "Scopolamine Patch",
+      "dose": "1",
+      "route": "TP"
+    }
+  ],
+  "daily_summaries": {
+    "summary": "住院期间血红蛋白及红细胞相关指标持续偏低，提示贫血状态未见明显改善；RDW正常，MCV升高，呈大细胞性贫血趋势。最关键异常为持续性低血红蛋白（最低9.1 g/dL）合并低 hematocrit（27.4%），提示贫血加重或治疗反应不佳。",
+    "trend": "improve"
+  }
+}
